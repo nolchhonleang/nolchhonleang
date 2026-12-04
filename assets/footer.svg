@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="Open to collaboration">
+  <defs>
+    <linearGradient id="fg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="55%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#071018"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,40 C200,10 400,70 600,35 C800,5 1000,55 1200,25 L1200,0 L0,0 Z" fill="#071018" opacity="0.35"/>
+  <rect y="20" width="1200" height="120" fill="url(#fg)"/>
+  <text x="600" y="95" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="600">Open to collaboration</text>
+</svg>

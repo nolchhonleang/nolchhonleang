@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Nol Chhonleang">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071018"/>
+      <stop offset="45%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect x="-200" y="0" width="240" height="280" fill="url(#shine)">
+    <animate attributeName="x" from="-200" to="1200" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="600" y="118" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700">Nol Chhonleang</text>
+  <text x="600" y="168" text-anchor="middle" fill="#CCFBF1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Software Developer · QA Engineer · Phnom Penh</text>
+  <text x="600" y="208" text-anchor="middle" fill="#99F6E4" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18">ណុល ឈុនលាង · Computer Science @ Norton University</text>
+  <path d="M0,250 C150,230 300,270 450,250 C600,230 750,270 900,245 C1050,220 1120,255 1200,240 L1200,280 L0,280 Z" fill="#071018" opacity="0.55"/>
+</svg>

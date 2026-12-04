@@ -6,7 +6,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071018,45:0F766E,100:14B8A6&height=220&section=header&text=Nol%20Chhonleang&fontSize=46&fontAlignY=34&fontColor=F8FAFC&desc=%E1%9E%8E%E1%9F%BB%E1%9E%9B%20%E1%9E%88%E1%9F%BB%E1%9E%93%E1%9E%9B%E1%9E%B6%E1%9E%84%20%C2%B7%20Software%20Developer%20%26%20QA%20Engineer%20%C2%B7%20Phnom%20Penh&descSize=13&descAlignY=56&animation=fadeIn" alt="Nol Chhonleang profile header" width="100%" />
+  <img src="./assets/header.svg" alt="Nol Chhonleang profile header" width="100%" />
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=1000&color=5EEAD4&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=85&lines=Software+Developer+%7C+QA+Engineer;Full-stack+systems+%C2%B7+APIs+%C2%B7+Mobile+%C2%B7+CV;Secure.+Tested.+Production-minded.;Computer+Science+%40+Norton+University" alt="Animated roles for Nol Chhonleang" />
 
@@ -155,7 +155,7 @@ I work across full-stack product systems and banking-style platforms, with addit
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,55:0F766E,100:071018&height=140&section=footer&text=Open%20to%20collaboration&fontSize=22&fontColor=F8FAFC&animation=fadeIn" alt="Footer — Nol Chhonleang" width="100%" />
+  <img src="./assets/footer.svg" alt="Footer — Nol Chhonleang" width="100%" />
 
   <p>
     <b>Nol Chhonleang</b> · Software Developer · QA Engineer · Phnom Penh<br/>
