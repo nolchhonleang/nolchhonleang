@@ -6,7 +6,7 @@
 
 <div align="center">
 
-  <img src="./assets/header.svg" alt="Nol Chhonleang profile header" width="100%" />
+  <img src="https://raw.githubusercontent.com/nolchhonleang/nolchhonleang/main/assets/header.svg" alt="Nol Chhonleang profile header" width="100%" />
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=1000&color=5EEAD4&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=85&lines=Software+Developer+%7C+QA+Engineer;Full-stack+systems+%C2%B7+APIs+%C2%B7+Mobile+%C2%B7+CV;Secure.+Tested.+Production-minded.;Computer+Science+%40+Norton+University" alt="Animated roles for Nol Chhonleang" />
 
@@ -155,7 +155,7 @@ I work across full-stack product systems and banking-style platforms, with addit
 
 <div align="center">
 
-  <img src="./assets/footer.svg" alt="Footer — Nol Chhonleang" width="100%" />
+  <img src="https://raw.githubusercontent.com/nolchhonleang/nolchhonleang/main/assets/footer.svg" alt="Footer — Nol Chhonleang" width="100%" />
 
   <p>
     <b>Nol Chhonleang</b> · Software Developer · QA Engineer · Phnom Penh<br/>
